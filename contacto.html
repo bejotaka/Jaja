@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unirse a la Comunidad - PixelCritix</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>PixelCritix</h1>
+        <p>¡Queremos saber tu opinión!</p>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="juegos.html">Juegos y Notas</a></li>
+            <li><a href="contacto.html" class="active">Sumate</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Formulario de Registro y Reseñas</h2>
+        <p>¿Sos creador de contenido o un ávido jugador? Dejanos tu reseña y aparecerá en nuestra web.</p>
+
+        <form action="#" method="POST" class="main-form">
+            <div class="form-group">
+                <label for="username">Nombre de Usuario / Streamer:</label>
+                <input type="text" id="username" name="username" placeholder="Ej: Coscu" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="platform">Plataforma donde transmitís/mirás:</label>
+                <select id="platform" name="platform">
+                    <option value="twitch">Twitch</option>
+                    <option value="kick">Kick</option>
+                    <option value="youtube">YouTube</option>
+                    <option value="otro">Solo Jugador</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="review">Tu Reseña de tu juego favorito:</label>
+                <textarea id="review" name="review" rows="5" placeholder="Escribí acá qué opinás de Fortnite, Isaac, etc..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Mi Reseña</button>
+        </form>
+    </main>
+
+    <footer id="main-footer">
+        <p>&copy; 2026 - Trabajo Práctico de Programación Web. Desarrollado por un futuro Crack.</p>
+    </footer>
+
+</body>
+</html>
