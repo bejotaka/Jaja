@@ -1,0 +1,220 @@
+/* --- Variables de Color (Estilo Gaming Dark Mode) --- */
+:root {
+    --bg-dark: #121214;
+    --bg-card: #1a1a1e;
+    --primary: #9146ff; /* Color Morado Twitch */
+    --secondary: #53fc18; /* Verde Neón Kick */
+    --text-color: #e1e1e6;
+    --text-muted: #a4a4a4;
+}
+
+/* --- Reseteo Global --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* --- Estructura Básica (Header, Nav, Footer) --- */
+#main-header {
+    background: linear-gradient(135deg, #1f1f23, #0f0f12);
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 3px solid var(--primary);
+}
+
+#main-header h1 {
+    color: var(--secondary);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    background-color: #1f1f23;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li a {
+    display: block;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    transition: background 0.3s; /* Transición simple */
+}
+
+.navbar ul li a:hover, .navbar ul li a.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* --- Grillas y Cards (Index) --- */
+.grid-reviews {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.review-card {
+    background-color: var(--bg-card);
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary);
+}
+
+.review-card h3 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+blockquote {
+    font-style: italic;
+    color: var(--text-muted);
+    margin: 15px 0;
+    position: relative;
+}
+
+/* Badges de plataformas */
+.badge {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.twitch { background-color: var(--primary); color: white; }
+.kick { background-color: var(--secondary); color: black; }
+
+/* --- Animación Requerida (Efecto Hover en Cards) --- */
+.animate-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animate-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(145, 70, 255, 0.2);
+}
+
+/* --- Tablas (Juegos) --- */
+.table-responsive {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--bg-card);
+}
+
+.data-table th, .data-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #2e2e35;
+}
+
+.data-table th {
+    background-color: #26262b;
+    color: var(--secondary);
+}
+
+.rating-excelent { color: #00ff88; font-weight: bold; }
+.rating-good { color: #a3ff00; font-weight: bold; }
+.rating-regular { color: #ffaa00; font-weight: bold; }
+
+/* --- Formularios (Contacto) --- */
+.main-form {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #121214;
+    border: 1px solid #3a3a42;
+    color: white;
+    border-radius: 4px;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+.btn-submit {
+    background-color: var(--secondary);
+    color: black;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #42cb10;
+}
+
+/* --- Footer --- */
+#main-footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #0f0f12;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+/* --- Diseño Responsivo (Mobile First / Adaptación) --- */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    #main-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .container {
+        margin: 20px auto;
+    }
+}
